@@ -1,0 +1,11 @@
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\bin\Debug\AppBuscaCep.exe.config
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\bin\Debug\AppBuscaCep.exe
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\bin\Debug\AppBuscaCep.pdb
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\obj\Debug\AppBuscaCep.csproj.AssemblyReference.cache
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\obj\Debug\AppBuscaCep.csproj.SuggestedBindingRedirects.cache
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\obj\Debug\AppBuscaCep.frmBuscaCEP.resources
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\obj\Debug\AppBuscaCep.Properties.Resources.resources
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\obj\Debug\AppBuscaCep.csproj.GenerateResource.cache
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\obj\Debug\AppBuscaCep.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\obj\Debug\AppBuscaCep.exe
+C:\Users\Aluno\Desktop\AppCep\AppBuscaCep\AppBuscaCep\obj\Debug\AppBuscaCep.pdb
